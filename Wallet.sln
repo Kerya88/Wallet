@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wallet", "Wallet\Wallet.csproj", "{C3BBC9F3-1768-44D0-95DD-DD1D8333EA4D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C3BBC9F3-1768-44D0-95DD-DD1D8333EA4D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3BBC9F3-1768-44D0-95DD-DD1D8333EA4D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3BBC9F3-1768-44D0-95DD-DD1D8333EA4D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3BBC9F3-1768-44D0-95DD-DD1D8333EA4D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
